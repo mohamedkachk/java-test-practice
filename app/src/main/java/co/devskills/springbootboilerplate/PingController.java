@@ -11,6 +11,6 @@ public class PingController {
     @GetMapping(value = "/ping")
     @ResponseStatus(HttpStatus.OK)
     public String healthCheck(){
-        return "pong";
+        return "Välkommen till min Java-app! Testa att gå till /ping eller /hello";
     }
 }
