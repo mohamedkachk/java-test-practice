@@ -13,4 +13,9 @@ public class PingController {
     public String healthCheck(){
         return "Välkommen till min Java-app! Testa att gå till /ping eller /hello";
     }
+
+    @GetMapping(value = "/trainee-info")
+    public Trainee getInfo() {
+    return new Trainee("Mohamed", "Redo för nästa steg!");
+}
 }
